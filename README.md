@@ -98,6 +98,7 @@ npx @deepseek-ai/dsh web
 - [xiaobright/dsh-anchored-standard](https://github.com/xiaobright/dsh-anchored-standard) ⭐ 3.6k - 两阶段 DSH preset：极简对齐引导后加载完整 Standard 工具。
 - [liustack/modlens](https://github.com/liustack/modlens) ⭐ 3.2k - 首个 DSH 视觉插件：粘贴图片，输出结构化 JSON 证据（OCR、布局、语义），也是纯文本 Agent 的通用视觉桥。
 - [ysr666/dsh-vision-router](https://github.com/ysr666/dsh-vision-router) ⭐ 806 - 给纯文本 DSH Agent 装上眼睛：内置免 key 视觉链 + 像素级视觉工具。
+- [saya-ch/dsh-mobile](https://github.com/saya-ch/dsh-mobile) ⭐ 1.2k - DeepSeek Harness 安全远程访问插件与 Android App：手机经局域网或 Tailscale / cpolar / cloudflared / FRP / iroh 续上电脑端会话与工作区，支持设备配对、触屏界面与网页推送。
 - [Anionex/dsh-vision-toolkit](https://github.com/Anionex/dsh-vision-toolkit) ⭐ 736 - 更强的视觉工具箱：免费使用、粘贴图片直接识别、多图问答、截图还原前端 UI。
 - [NanmiCoder/dsh-agent-teams](https://github.com/NanmiCoder/dsh-agent-teams) ⭐ 593 - AgentTeams 多智能体协作插件。
 - [yjh051108/dsh-router-standard](https://github.com/yjh051108/dsh-router-standard) ⭐ 345 - 任务感知的推理模式路由：spec / mixed / react 三档实测行为带与阶段转换。
