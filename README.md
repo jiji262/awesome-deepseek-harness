@@ -134,6 +134,7 @@ npx @deepseek-ai/dsh web
 - [adoresever/graph-memory](https://github.com/adoresever/graph-memory) ⭐ 554 - 知识图谱记忆插件，从对话中抽取结构化三元组。
 - [mnemon-dev/mnemon](https://github.com/mnemon-dev/mnemon) ⭐ 484 - 图结构的 Agent 持久记忆，单二进制，支持 DSH。
 - [csyangwen/dsh-memory-evolve](https://github.com/csyangwen/dsh-memory-evolve) ⭐ 188 - 纯插件实现跨会话长期记忆 + 后台自我进化：五轨记忆、技能自我进化、待办与调度。
+- [QuoteMem/QuoteMem](https://github.com/QuoteMem/QuoteMem) ⭐ 89 - DSH 插件在本机保存跨会话记忆，找回决定时可查看原文和历史版本。
 - [PerryLink/dsh-memento](https://github.com/PerryLink/dsh-memento) ⭐ 58 - 有界、分层、带审批门、可审计的跨会话记忆：ctx.memory 服务 + 零依赖 SQLite provider + 冻结快照注入。
 
 ## 相关 Harness 与 Agent 运行时
