@@ -163,6 +163,7 @@ npx @deepseek-ai/dsh web
 - [yejiming/MuseAI](https://github.com/yejiming/MuseAI) ⭐ 589 - AI roleplay and story worlds, with DSH plugin support.
 - [PM-Shawn/Abu-Cowork](https://github.com/PM-Shawn/Abu-Cowork) ⭐ 337 - Open-source alternative to Claude Cowork: a local-first AI agent desktop app.
 - [alaliqing/claude-paper](https://github.com/alaliqing/claude-paper) ⭐ 319 - Cross-agent research paper toolkit for Claude Code, Codex, OpenCode, and DSH.
+- [Darvinini-Xray/dsh-upgrade-check](https://github.com/Darvinini-Xray/dsh-upgrade-check) ⭐ 0 - Offline Windows utility that compares plugin requirements and suggests which updates to test before or after a DSH desktop upgrade.
 
 ## Tutorials & Learning Resources
 
